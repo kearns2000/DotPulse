@@ -1,0 +1,6 @@
+@DotPulse.SampleApi_HostAddress = http://localhost:5261
+
+GET {{DotPulse.SampleApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

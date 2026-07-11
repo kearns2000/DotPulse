@@ -1,0 +1,44 @@
+{
+  "diagnostics": {
+    "threadPoolStarvation": {
+      "enabled": true,
+      "queueLengthThreshold": 100,
+      "minimumDurationSeconds": 15,
+      "maximumCpuPercent": 75
+    },
+    "exceptionStorm": {
+      "enabled": true,
+      "exceptionsPerMinute": 100,
+      "percentageIncreaseThreshold": 200
+    },
+    "memoryGrowth": {
+      "enabled": true,
+      "megabytesPerMinute": 100
+    },
+    "allocationPressure": {
+      "enabled": true,
+      "allocationRateMegabytesPerSecond": 50,
+      "gen0CollectionsPerMinute": 60
+    },
+    "memoryRetention": {
+      "enabled": true,
+      "heapGrowthMegabytes": 50,
+      "minimumObservationSeconds": 30
+    },
+    "gcPressure": {
+      "enabled": true,
+      "gcTimePercentThreshold": 10,
+      "gen2CollectionsPerMinute": 5
+    },
+    "lockContention": {
+      "enabled": true,
+      "contentionEventsPerMinute": 50,
+      "maximumCpuPercent": 80
+    },
+    "idleProcess": {
+      "enabled": true,
+      "maximumCpuPercent": 1,
+      "maximumAllocationRate": 0.1
+    }
+  }
+}

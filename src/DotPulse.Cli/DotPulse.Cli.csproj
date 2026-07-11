@@ -1,0 +1,25 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <PackAsTool>true</PackAsTool>
+    <ToolCommandName>dotpulse</ToolCommandName>
+    <PackageId>DotPulse.Tool</PackageId>
+    <Version>1.0.0</Version>
+    <Description>Interactive terminal-based monitoring and diagnostics for live .NET processes.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection" />
+    <PackageReference Include="Microsoft.Extensions.Hosting" />
+    <PackageReference Include="System.CommandLine" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\DotPulse.Abstractions\DotPulse.Abstractions.csproj" />
+    <ProjectReference Include="..\DotPulse.Collectors.Diagnostics\DotPulse.Collectors.Diagnostics.csproj" />
+    <ProjectReference Include="..\DotPulse.Diagnostics\DotPulse.Diagnostics.csproj" />
+    <ProjectReference Include="..\DotPulse.Recording\DotPulse.Recording.csproj" />
+    <ProjectReference Include="..\DotPulse.Terminal\DotPulse.Terminal.csproj" />
+  </ItemGroup>
+</Project>
