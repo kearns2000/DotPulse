@@ -20,6 +20,7 @@ public static class ServiceCollectionExtensions
         services.AddSingleton<IDiagnosticRule, IdleProcessRule>();
         services.AddSingleton<IDiagnosticRule, ProcessMemoryGrowthRule>();
         services.AddSingleton<IConfigurationLoader, JsonConfigurationLoader>();
+        services.AddSingleton(new DiagnosticConfiguration());
         return services;
     }
 }
